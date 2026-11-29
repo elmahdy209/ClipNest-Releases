@@ -1,0 +1,17 @@
+# Protect public releases repository from accidental proprietary source commits
+*.py
+*.kt
+*.kts
+*.java
+*.spec
+*.iss
+.venv/
+.gradle/
+__pycache__/
+*.db
+*.key
+*.pem
+*.jks
+*.keystore
+Data/
+Exported Data/

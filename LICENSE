@@ -1,0 +1,17 @@
+CLIPNEST PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Elmahdy Abdallah. All Rights Reserved.
+
+ClipNest, including its source code, architecture, branding, icons, and compiled
+executables, is proprietary closed-source commercial software exclusively owned
+by Elmahdy Abdallah.
+
+Unless explicitly authorized in writing by the copyright holder:
+1. You may not copy, distribute, publish, sublicense, sell, rent, lease, or
+   redistribute the source code or compiled binaries in whole or in part.
+2. End users installing or running official binary releases are governed by
+   EULA.md (Draft Commercial End User License Agreement).
+3. Third-party open-source dependencies distributed alongside compiled binaries
+   (including PySide6 / Qt under LGPL-3.0-only, QtAwesome under MIT,
+   cryptography under Apache-2.0/BSD-3-Clause, and SIL OFL 1.1 fonts) remain
+   licensed to you under their respective upstream open-source terms detailed
+   in THIRD_PARTY_NOTICES.md.
