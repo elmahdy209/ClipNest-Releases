@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
   "product": "ClipNest",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "published_at_utc": "2026-11-28T00:00:00Z",
   "release_notes": "ClipNest Cross-Platform Release — Windows Desktop & Native Android with Direct Wi-Fi/LAN mTLS 1.3 Devices & Sync.",
-  "release_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/tag/v3.3.0",
+  "release_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/tag/v3.4.0",
   "platform": "multiplatform",
   "channel": "stable",
   "min_supported_version": "3.2.0",
   "sync_protocol_version": 1,
-  "installer_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.3.0/ClipNest-Setup.exe",
+  "installer_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.4.0/ClipNest-Setup.exe",
   "installer_sha256": "<64_CHAR_LOWERCASE_SHA256_INSTALLER>",
   "installer_size": 0,
-  "portable_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.3.0/ClipNest-v3.3.0-Portable-Win64.zip",
+  "portable_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.4.0/ClipNest-v3.4.0-Portable-Win64.zip",
   "portable_sha256": "<64_CHAR_LOWERCASE_SHA256_PORTABLE_ZIP>",
   "portable_size": 0,
   "platforms": {
     "windows_x64": {
       "min_os": "Windows 10 21H2+",
-      "installer_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.3.0/ClipNest-Setup.exe",
+      "installer_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.4.0/ClipNest-Setup.exe",
       "installer_sha256": "<64_CHAR_LOWERCASE_SHA256_INSTALLER>",
       "installer_size": 0,
-      "portable_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.3.0/ClipNest-v3.3.0-Portable-Win64.zip",
+      "portable_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.4.0/ClipNest-v3.4.0-Portable-Win64.zip",
       "portable_sha256": "<64_CHAR_LOWERCASE_SHA256_PORTABLE_ZIP>",
       "portable_size": 0
     },
     "android": {
       "min_sdk": 26,
       "version_code": 30400,
-      "apk_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.3.0/ClipNest-Android-v3.3.0-release.apk",
+      "apk_url": "https://github.com/<OWNER>/<REPOSITORY>/releases/download/v3.4.0/ClipNest-Android-v3.4.0-release.apk",
       "apk_sha256": "<64_CHAR_LOWERCASE_SHA256_ANDROID_APK>",
       "apk_size": 0
     }

@@ -1,4 +1,4 @@
-# Third-Party Software & Font Notices (ClipNest v3.3.0)
+# Third-Party Software & Font Notices (ClipNest v3.4.0)
 
 ClipNest is commercial proprietary software by **Elmahdy Abdallah** that bundles or links the open-source libraries and typefaces listed below. All bundled runtime dependencies were audited against the isolated build environment using `pip-licenses` and `pip-audit`.
 
